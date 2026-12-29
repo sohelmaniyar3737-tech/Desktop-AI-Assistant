@@ -1,0 +1,9 @@
+assistant:
+  default_user_name: "Sir"
+  assistant_name: null
+
+resources:
+  monitoring_enabled: true
+  ram:
+    warning_threshold: 80
+    critical_threshold: 90
